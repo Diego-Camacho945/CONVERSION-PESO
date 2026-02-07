@@ -1,0 +1,1 @@
+## Proyecto con fines educativos, enfocado en comprender el consumo de APIs y la migración de lógica de PHP a JavaScript para aplicaciones web estáticas.
